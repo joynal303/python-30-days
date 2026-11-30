@@ -98,3 +98,5 @@ import random
 numbers = [1, 2, 3, 4, 5]
 result = random.sample(numbers, 3)
 print(result)
+#খানে মূল List পরিবর্তন হয় না এবং একই নির্বাচন-এ কোনো Item পুনরাবৃত্তি হয় না।
+
