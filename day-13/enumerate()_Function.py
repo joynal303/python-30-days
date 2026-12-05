@@ -262,3 +262,19 @@ students = ["Abedin", "Rahim", "Jamal"]
 for serial, name in enumerate(students):
     print(f"{serial}. {name}")
 
+#practice
+fruits = ["Apple", "Mango", "Banana", "Orange"]
+for serial, name in enumerate(fruits, start=1):
+    print(f"{serial}. {name}")
+
+#zip() + enumerate()
+names = ["Abedin", "Rahim", "Jamal"]
+ages = [28, 25, 33]
+for index, (name, age) in enumerate(zip(names, ages), start=1):
+    print(f"{index}. {name} - {age}")
+
+#practice
+students = ["Abedin", "Rahim", "Jamal"]
+marks = [90, 85, 95]
+for index, (name, mark) in enumerate(zip(students, marks), start=1):
+    print(f"{index}. {name} - {mark}")
